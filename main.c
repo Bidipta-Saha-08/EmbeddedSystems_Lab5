@@ -35,6 +35,16 @@ int main()
         {
             x= STCTRL & (1<<16);
 
+            if ((GPIO_PORTF_DATA_R & SW1)==0)
+
+            {
+                GPIO_PORTF_DATA_R |= BLUE_LED;
+            }
+            else
+            {
+                GPIO_PORTF_DATA_R &= ~BLUE_LED;
+            }
+
         }
 
 
@@ -47,3 +57,5 @@ int main()
     }
 
 }
+
+
